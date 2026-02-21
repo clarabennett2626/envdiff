@@ -1,3 +1,3 @@
-module github.com/clarabennett2626/envdiff
+module github.com/clarabennettdev/envdiff
 
 go 1.22.0
